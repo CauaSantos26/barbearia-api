@@ -24,7 +24,7 @@ public class Agendamento {
 
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = "barbeiro_id")
-    private Barbeiros barbeiro;
+    private Barbeiro barbeiro;
 
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = "servico_id")
