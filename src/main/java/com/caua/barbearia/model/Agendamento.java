@@ -33,6 +33,9 @@ public class Agendamento {
     @Column(nullable = false)
     private LocalDateTime inicio;
 
+    @Column(nullable = false)
+    private LocalDateTime fim;
+
     @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 20)
     private StatusAgendamento status;
