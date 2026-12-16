@@ -97,15 +97,15 @@ O cliente **não** envia `fim` nem `status`: o servidor calcula o fim pela dura�
 
 **Agendamento criado**
 
-![Agendamento criado](docs/img/agendamento-criado.png)
+![Agendamento criado](docs/img/agendamento.png)
 
 **Conflito de horário recusado (409)**
 
-![Conflito 409](docs/img/conflito-409.png)
+![Conflito 409](docs/img/conflito.png)
 
 **Cliente inexistente (404)**
 
-![Cliente inexistente 404](docs/img/cliente-404.png)
+![Cliente inexistente 404](docs/img/cliente.png)
 
 ## Segurança
 
